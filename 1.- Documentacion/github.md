@@ -10,7 +10,7 @@
 cd ~/Proyectos/agua
 git status
 git add .
-git commit -m "Descripción de los cambios"
+git commit -m "ok"
 git push
 ```
 
